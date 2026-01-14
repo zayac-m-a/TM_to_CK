@@ -10,7 +10,7 @@ class AdvancedExcelTransferApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Advanced Excel Data Transfer")
-        self.root.geometry("700x900")
+        self.root.geometry("700x700")
 
         # Переменные
         self.tm_file = tk.StringVar()
